@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/
+*.log
+*.bak*
+*.pem
+*.key
+.DS_Store
+# your personal security blocklist (see scripts/security-check.js)
+scripts/blocklist.local.txt

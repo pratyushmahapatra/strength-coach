@@ -1,0 +1,19 @@
+{
+  "name": "strength-coach",
+  "version": "1.0.0",
+  "description": "Self-hosted strength-training companion: workout sheet scanning, workout player, weekly planner, AI coach (single user, zero required dependencies)",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "main": "app.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node app.js",
+    "start:env": "node --env-file=.env app.js",
+    "check": "node scripts/security-check.js",
+    "test": "node test/smoke.js"
+  },
+  "optionalDependencies": {
+    "web-push": "^3.6.7"
+  }
+}
